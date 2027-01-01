@@ -12,7 +12,15 @@
     </div>
     <div class="form-group">
       <label for="resortImageUrl">Resort Image</label>
-      <input type="file" id="resortImageUrl" name="resortImageUrl"  formControlName="resortImageUrl">
+      <select id="resortImageUrl" name="resortImageUrl" formControlName="resortImageUrl">
+        <option value="">Select a resort image</option>
+        <option value="re1.jpg">Oceanfront resort</option>
+        <option value="re2.jpg">Palm resort pool</option>
+        <option value="re3.jpg">Mountain resort</option>
+        <option value="re4.jpg">Royal lagoon resort</option>
+        <option value="re5.jpg">Island resort</option>
+        <option value="re6.jpg">Garden resort</option>
+      </select>
       <div *ngIf="resortImageUrl.invalid && resortImageUrl.touched" class="error-message">
         Please select an image
       </div>

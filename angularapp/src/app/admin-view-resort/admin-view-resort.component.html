@@ -20,7 +20,7 @@
             <td>{{r.resortId}}</td>
              <td>{{r.resortName}}</td>
              <td>{{r.description}}</td>
-             <td><img [src]="'assets/'+r.resortImageUrl"></td>
+             <td><img [src]="'assets/'+r.resortImageUrl" [alt]="r.resortName" style="width:180px;height:120px;object-fit:cover;"></td>
              <td>{{r.resortAvailableStatus}}</td>
              <td>{{r.resortLocation}}</td>
              <td>{{r.capacity}}</td>
