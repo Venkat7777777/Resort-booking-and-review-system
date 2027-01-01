@@ -1,4 +1,4 @@
-package com.examly.springapp.exceptions;
+package com.resortbooking.springapp.exceptions;
 
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

@@ -1,8 +1,8 @@
-package com.examly.springapp.service;
+package com.resortbooking.springapp.service;
 import java.util.List;
  
-import com.examly.springapp.model.Booking;
-import com.examly.springapp.model.Review;
+import com.resortbooking.springapp.model.Booking;
+import com.resortbooking.springapp.model.Review;
  
 public interface ReviewService {
     public List<Review> getAllReviews();

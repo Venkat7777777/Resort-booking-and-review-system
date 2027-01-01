@@ -1,4 +1,4 @@
-package com.examly.springapp.configuration;
+package com.resortbooking.springapp.configuration;
  
  
 import org.slf4j.Logger;
@@ -8,8 +8,8 @@ import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.security.core.userdetails.UserDetailsService;
 import org.springframework.security.core.userdetails.UsernameNotFoundException;
 import org.springframework.stereotype.Component;
-import com.examly.springapp.repository.UserRepo;
-import com.examly.springapp.model.User;
+import com.resortbooking.springapp.repository.UserRepo;
+import com.resortbooking.springapp.model.User;
  
 @Component
 //interface provided by springsecirity->userdetailservice

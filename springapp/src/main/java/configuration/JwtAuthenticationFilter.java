@@ -1,4 +1,4 @@
-package com.examly.springapp.configuration;
+package com.resortbooking.springapp.configuration;
 
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;

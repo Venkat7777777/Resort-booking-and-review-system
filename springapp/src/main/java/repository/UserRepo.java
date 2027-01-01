@@ -1,11 +1,11 @@
-package com.examly.springapp.repository;
+package com.resortbooking.springapp.repository;
  
 import java.util.Optional;
  
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
  
-import com.examly.springapp.model.User;
+import com.resortbooking.springapp.model.User;
  
 @Repository
 public interface UserRepo extends JpaRepository<User, Long> {

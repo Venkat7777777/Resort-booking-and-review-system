@@ -31,8 +31,6 @@ import { AuthInterceptor } from './services/auth.interceptor';
 //import { CustomerDashboardComponent } from './customer-dashboard/customer-dashboard.component';
 
 
-//https://8080-caedfeebafefcaddbabacfcbfebecfedabaadcb.premiumproject.examly.io/
-
 @NgModule({
   declarations: [
     AppComponent,

@@ -1,4 +1,4 @@
-package com.examly.springapp.configuration;
+package com.resortbooking.springapp.configuration;
  
  
 import org.springframework.beans.factory.annotation.Autowired;

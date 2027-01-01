@@ -1,4 +1,4 @@
-package com.examly.springapp.controller;
+package com.resortbooking.springapp.controller;
  
 import org.springframework.beans.factory.annotation.Autowired;
 // import org.springframework.security.core.Authentication;
@@ -17,12 +17,12 @@ import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RestController;
  
-import com.examly.springapp.configuration.JwtUtils;
-import com.examly.springapp.dto.JwtResponse;
-import com.examly.springapp.dto.MessageDto;
-import com.examly.springapp.model.User;
-import com.examly.springapp.service.UserService;
-import com.examly.springapp.repository.UserRepo;
+import com.resortbooking.springapp.configuration.JwtUtils;
+import com.resortbooking.springapp.dto.JwtResponse;
+import com.resortbooking.springapp.dto.MessageDto;
+import com.resortbooking.springapp.model.User;
+import com.resortbooking.springapp.service.UserService;
+import com.resortbooking.springapp.repository.UserRepo;
 import java.util.Optional;
  
 @RestController

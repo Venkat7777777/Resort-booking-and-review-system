@@ -1,4 +1,4 @@
-package com.examly.springapp.service;
+package com.resortbooking.springapp.service;
  
 import java.util.Optional;
  
@@ -6,9 +6,9 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
  
-import com.examly.springapp.exceptions.UserExistException;
-import com.examly.springapp.model.User;
-import com.examly.springapp.repository.UserRepo;
+import com.resortbooking.springapp.exceptions.UserExistException;
+import com.resortbooking.springapp.model.User;
+import com.resortbooking.springapp.repository.UserRepo;
  
 @Service
 public class UserServiceImpl implements UserService {

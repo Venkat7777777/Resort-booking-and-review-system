@@ -1,10 +1,10 @@
-package com.examly.springapp.repository;
+package com.resortbooking.springapp.repository;
 
 
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
-import com.examly.springapp.model.Payment;
+import com.resortbooking.springapp.model.Payment;
 
 @Repository
 public interface PaymentRepo extends JpaRepository<Payment,Long>{

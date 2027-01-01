@@ -1,4 +1,4 @@
-package com.examly.springapp.controller;
+package com.resortbooking.springapp.controller;
 import org.springframework.web.bind.annotation.RestController;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
@@ -9,8 +9,8 @@ import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.PutMapping;
 import org.springframework.web.bind.annotation.RequestBody;
-import com.examly.springapp.model.Resort;
-import com.examly.springapp.service.ResortServiceImpl;
+import com.resortbooking.springapp.model.Resort;
+import com.resortbooking.springapp.service.ResortServiceImpl;
 
 @RestController
 //write your link

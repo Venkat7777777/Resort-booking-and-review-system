@@ -1,5 +1,5 @@
-package com.examly.springapp.service;
-import com.examly.springapp.model.Resort;
+package com.resortbooking.springapp.service;
+import com.resortbooking.springapp.model.Resort;
 import java.util.List;
 
 public interface ResortService {

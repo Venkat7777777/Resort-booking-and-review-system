@@ -1,15 +1,15 @@
-package com.examly.springapp.service;
+package com.resortbooking.springapp.service;
 import java.util.List;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
-import com.examly.springapp.model.Booking;
-import com.examly.springapp.model.Resort;
-import com.examly.springapp.model.Review;
-import com.examly.springapp.repository.ResortRepo;
-import com.examly.springapp.repository.ReviewRepo;
-import com.examly.springapp.repository.UserRepo;
-import com.examly.springapp.model.User;
+import com.resortbooking.springapp.model.Booking;
+import com.resortbooking.springapp.model.Resort;
+import com.resortbooking.springapp.model.Review;
+import com.resortbooking.springapp.repository.ResortRepo;
+import com.resortbooking.springapp.repository.ReviewRepo;
+import com.resortbooking.springapp.repository.UserRepo;
+import com.resortbooking.springapp.model.User;
  
 @Service
 public class ReviewServiceImpl implements ReviewService{

@@ -1,4 +1,4 @@
-package com.examly.springapp.configuration;
+package com.resortbooking.springapp.configuration;
  
 import io.jsonwebtoken.Claims;
 import io.jsonwebtoken.Jwts;

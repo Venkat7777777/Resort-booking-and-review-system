@@ -1,4 +1,4 @@
-package com.examly.springapp.dto;
+package com.resortbooking.springapp.dto;
  
 public class JwtResponse {
     private String token;

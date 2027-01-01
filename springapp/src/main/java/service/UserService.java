@@ -1,7 +1,7 @@
 
-package com.examly.springapp.service;
+package com.resortbooking.springapp.service;
  
-import com.examly.springapp.model.User;
+import com.resortbooking.springapp.model.User;
  
 public interface UserService {
    

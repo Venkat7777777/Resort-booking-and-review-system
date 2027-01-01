@@ -1,4 +1,4 @@
-package com.examly.springapp.model;
+package com.resortbooking.springapp.model;
 
 import java.util.Date;
 

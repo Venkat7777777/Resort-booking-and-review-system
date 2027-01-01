@@ -1,4 +1,4 @@
-package com.examly.springapp.controller;
+package com.resortbooking.springapp.controller;
  
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
@@ -11,8 +11,8 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RestController;
  
  
-import com.examly.springapp.model.Review;
-import com.examly.springapp.service.ReviewService;
+import com.resortbooking.springapp.model.Review;
+import com.resortbooking.springapp.service.ReviewService;
  
  
 @RestController
