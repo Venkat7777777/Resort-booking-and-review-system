@@ -1,0 +1,8 @@
+:host { display:block; }
+.app-nav { display:flex; align-items:center; justify-content:space-between; gap:18px; padding:10px 24px; background:rgba(255,255,255,.94); box-shadow:0 3px 16px rgba(15,23,42,.12); }
+.brand,.nav-actions button { border:0; background:transparent; color:#163d3a; font-weight:600; cursor:pointer; }
+.brand { display:flex; align-items:center; gap:9px; font-size:1.05rem; }
+.nav-actions { display:flex; flex-wrap:wrap; gap:8px; }
+.nav-actions button { padding:8px 12px; border-radius:8px; }
+.nav-actions button:hover { background:#dceeea; }
+@media(max-width:720px){ .app-nav{align-items:flex-start;flex-direction:column}.nav-actions{gap:4px}.nav-actions button{padding:7px 9px} }

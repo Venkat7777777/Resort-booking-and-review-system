@@ -1,31 +1,29 @@
-.container{
-    border: 1px solid black;
-    padding: 1rem;
-    background-color: aliceblue;
-     /* overflow: scroll; */
-     height: 500px;
-     width:100%;
-     padding: 5rem;
- 
-   
+.review-page {
+  flex: 1;
+  padding: 32px 24px 48px;
 }
-table, th, td {
-    border: 1px solid black;
-    border-collapse: collapse;
-  }
-  th, td {
-    border-color: #96D4D4;
-  }
- 
-  th , td{
-    text-align: center;
- 
-  }
-
-  .center{
-     /* overflow: scroll; */
-     height: 500px;
-     width:100%;
-     padding: 5rem;
- 
-  }
+.review-page h1 {
+  text-align: center;
+  margin-bottom: 24px;
+}
+.table-wrap {
+  max-width: 1180px;
+  margin: 0 auto;
+  overflow-x: auto;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(15,23,42,.14);
+}
+.table-wrap table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.table-wrap th,
+.table-wrap td {
+  padding: 12px;
+  border: 1px solid #d6e0df;
+  text-align: left;
+}
+.table-wrap th {
+  background: #245a56;
+  color: #fff;
+}

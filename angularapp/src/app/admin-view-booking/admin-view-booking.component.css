@@ -1,5 +1,38 @@
- .center{/* overflow: scroll; */
- height: 500px;
- width:100%;
- padding: 5rem;
- }
+.booking-page {
+  flex: 1;
+  padding: 32px 24px 48px;
+}
+.booking-page h1 {
+  text-align: center;
+  margin-bottom: 24px;
+}
+.table-wrap {
+  max-width: 1180px;
+  margin: 0 auto;
+  overflow-x: auto;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(15,23,42,.14);
+}
+.table-wrap table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.table-wrap th,
+.table-wrap td {
+  padding: 12px;
+  border: 1px solid #d6e0df;
+  text-align: left;
+}
+.table-wrap th {
+  background: #245a56;
+  color: #fff;
+}
+.table-wrap button {
+  margin: 3px;
+  padding: 7px 10px;
+  border: 0;
+  border-radius: 6px;
+  background: #0f766e;
+  color: #fff;
+  cursor: pointer;
+}

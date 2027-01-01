@@ -1,1 +1,131 @@
-/* You can add global styles to this file, and also import other style files */
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1f2937;
+  background: #edf5f4;
+}
+
+app-root,
+router-outlet {
+  display: block;
+}
+
+app-home,
+app-login,
+app-registration,
+app-customer-view-resort,
+app-customer-view-booking,
+app-customer-view-review,
+app-add-booking,
+app-add-review,
+app-payment,
+app-admin-view-resort,
+app-admin-view-booking,
+app-admin-view-review,
+app-add-resort,
+app-admin-edit-resort {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+app-home {
+  background-image: linear-gradient(rgba(239, 246, 244, 0.78), rgba(239, 246, 244, 0.72)), url('/assets/re2.jpg');
+}
+
+app-login {
+  background-image: linear-gradient(rgba(18, 31, 31, 0.55), rgba(18, 31, 31, 0.62)), url('/assets/re1.jpg');
+}
+
+app-registration {
+  background-image: linear-gradient(rgba(242, 247, 246, 0.84), rgba(242, 247, 246, 0.78)), url('/assets/re2.jpg');
+}
+
+app-customer-view-resort {
+  background-image: linear-gradient(rgba(244, 248, 247, 0.82), rgba(244, 248, 247, 0.76)), url('/assets/re3.jpg');
+}
+
+app-customer-view-booking {
+  background-image: linear-gradient(rgba(244, 248, 247, 0.84), rgba(244, 248, 247, 0.78)), url('/assets/re4.jpg');
+}
+
+app-customer-view-review {
+  background-image: linear-gradient(rgba(244, 248, 247, 0.84), rgba(244, 248, 247, 0.78)), url('/assets/re5.jpg');
+}
+
+app-add-booking {
+  background-image: linear-gradient(rgba(244, 248, 247, 0.84), rgba(244, 248, 247, 0.78)), url('/assets/re6.jpg');
+}
+
+app-add-review {
+  background-image: linear-gradient(rgba(244, 248, 247, 0.84), rgba(244, 248, 247, 0.78)), url('/assets/re1.jpg');
+}
+
+app-payment {
+  background-image: linear-gradient(rgba(244, 248, 247, 0.84), rgba(244, 248, 247, 0.78)), url('/assets/re2.jpg');
+}
+
+app-admin-view-resort {
+  background-image: linear-gradient(rgba(238, 244, 243, 0.84), rgba(238, 244, 243, 0.78)), url('/assets/re3.jpg');
+}
+
+app-admin-view-booking {
+  background-image: linear-gradient(rgba(238, 244, 243, 0.84), rgba(238, 244, 243, 0.78)), url('/assets/re4.jpg');
+}
+
+app-admin-view-review {
+  background-image: linear-gradient(rgba(238, 244, 243, 0.84), rgba(238, 244, 243, 0.78)), url('/assets/re5.jpg');
+}
+
+app-add-resort {
+  background-image: linear-gradient(rgba(238, 244, 243, 0.84), rgba(238, 244, 243, 0.78)), url('/assets/re6.jpg');
+}
+
+app-admin-edit-resort {
+  background-image: linear-gradient(rgba(238, 244, 243, 0.84), rgba(238, 244, 243, 0.78)), url('/assets/re1.jpg');
+}
+
+app-footer {
+  display: block;
+  margin-top: auto;
+  width: 100%;
+}
+
+.center,
+.container,
+div.center {
+  box-sizing: border-box;
+}
+
+table {
+  background: rgba(255, 255, 255, 0.92);
+}
+
+form {
+  background: rgba(255, 255, 255, 0.94);
+}
+
+@media (max-width: 720px) {
+  app-home,
+  app-login,
+  app-registration,
+  app-customer-view-resort,
+  app-customer-view-booking,
+  app-customer-view-review,
+  app-add-booking,
+  app-add-review,
+  app-payment,
+  app-admin-view-resort,
+  app-admin-view-booking,
+  app-admin-view-review,
+  app-add-resort,
+  app-admin-edit-resort {
+    background-attachment: scroll;
+  }
+}

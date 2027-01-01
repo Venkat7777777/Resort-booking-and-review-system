@@ -7,15 +7,12 @@
   font-family: 'Poppins',sans-serif;
 }
  
-body{
+.login-page{
   display: flex;
   justify-content: flex-end;
   align-items: center;
   min-height: 100vh;
-  background:url("/assets/re1.jpg");
-  background-repeat: no-repeat;
-  /* background-size: cover; */
-  background-size: 100% ;
+  flex:1;
   padding: 0 150px;
 }
  
