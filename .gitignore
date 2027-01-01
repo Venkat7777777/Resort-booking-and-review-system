@@ -1,0 +1,27 @@
+# Angular
+angularapp/node_modules/
+angularapp/dist/
+angularapp/.angular/
+angularapp/.sass-cache/
+
+# Spring
+springapp/target/
+springapp/.mvn/
+
+# IDE and OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment secrets
+.env
+.env.*
+*.local

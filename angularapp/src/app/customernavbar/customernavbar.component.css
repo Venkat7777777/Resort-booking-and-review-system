@@ -1,0 +1,8 @@
+/* Intentionally minimal.
+   This file is required because customernavbar.component.ts references it. */
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
